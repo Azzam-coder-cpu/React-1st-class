@@ -11,7 +11,6 @@ const Greeting : FC<GreetingProps> = ({city}) => {
     return (
         <div>
             <h1 className="message" style={{backgroundColor : 'blue'}}>Welcome to {city}</h1>
-            <h1 className="message" style={{backgroundColor : 'blue'}}>Welcome to {city}</h1>
         </div>
     )
 }
